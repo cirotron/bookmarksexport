@@ -1,0 +1,14 @@
+# Exported bookmark data (contains personal browsing history)
+bookmarks_*.csv
+bookmarks_*.json
+bookmarks_*.html
+test_export_*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local tool config
+.claude/
